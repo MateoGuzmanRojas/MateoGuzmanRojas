@@ -1,4 +1,4 @@
-## Hi there 👋
+## Digital economics student at Peter the Great Polytechnic University in St. Petersburg, Russia. Focused on performing analysis and interpretation of economic data using Excel, Power BI, and Python, with AI applied as a support tool to facilitate more accurate work.
 
 <!--
 **MateoGuzmanRojas/MateoGuzmanRojas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
